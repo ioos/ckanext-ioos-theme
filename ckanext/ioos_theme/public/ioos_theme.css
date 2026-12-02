@@ -406,8 +406,9 @@ html, body {
 }
 
 .homepage-table td, th {
-  max-width: 110px;
+  max-width: 7em;
   padding-right: 23px;
+  overflow-wrap: break-word;
 }
 
 .homepage-table img {
